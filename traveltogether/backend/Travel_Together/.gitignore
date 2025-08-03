@@ -1,0 +1,50 @@
+﻿## .NET Core / .NET 5+ build
+bin/
+obj/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Logs and Serilog files
+*.log
+logs/
+*.txt
+
+## VS Code and Rider config
+.vscode/
+.vs/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+## System and environment files
+*.DS_Store
+Thumbs.db
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+
+## Dotnet Tools
+.dotnet-tools/
+
+## Configuration
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+## Publish folder
+publish/
+dist/
+
+## Others (optional)
+*.zip
+*.tar.gz
+*.bak
+*.old

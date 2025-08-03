@@ -1,0 +1,15 @@
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\bin\Debug\net8.0\Contollers.deps.json
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\bin\Debug\net8.0\Contollers.dll
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\bin\Debug\net8.0\Contollers.pdb
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\obj\Debug\net8.0\Contollers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\obj\Debug\net8.0\Contollers.AssemblyInfoInputs.cache
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\obj\Debug\net8.0\Contollers.AssemblyInfo.cs
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\obj\Debug\net8.0\Contollers.csproj.CoreCompileInputs.cache
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\obj\Debug\net8.0\Contollers.dll
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\obj\Debug\net8.0\refint\Contollers.dll
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\obj\Debug\net8.0\Contollers.pdb
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\obj\Debug\net8.0\ref\Contollers.dll
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\bin\Debug\net8.0\CommonLayer.dll
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\bin\Debug\net8.0\CommonLayer.pdb
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\obj\Debug\net8.0\Contollers.csproj.AssemblyReference.cache
+C:\Users\ZEAL INSTITUTE\Desktop\switch_project\traveltogether\backend\Contollers\obj\Debug\net8.0\Contollers.csproj.Up2Date

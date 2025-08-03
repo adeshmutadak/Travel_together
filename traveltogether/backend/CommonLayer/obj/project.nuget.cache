@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "kQ4Q4XnV2CzzJDdfgmIBdLaPrZgCSgVmJf003duuz/kzAeElXarG0DWSDcdzDvsqMZc7yLdDryo4kxgGHO21YA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\CommonLayer\\CommonLayer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ZEAL INSTITUTE\\.nuget\\packages\\serilog\\4.3.0\\serilog.4.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}

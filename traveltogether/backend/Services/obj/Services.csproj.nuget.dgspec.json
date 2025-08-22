@@ -45,9 +45,21 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.IdentityModel.Tokens": {
+              "target": "Package",
+              "version": "[8.13.1, )"
+            },
             "Serilog": {
               "target": "Package",
               "version": "[4.3.0, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.13.1, )"
             }
           },
           "imports": [
@@ -70,14 +82,14 @@
         }
       }
     },
-    "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Contollers\\Contollers.csproj": {
+    "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Data\\Data.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Contollers\\Contollers.csproj",
-        "projectName": "Contollers",
-        "projectPath": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Contollers\\Contollers.csproj",
+        "projectUniqueName": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Data\\Data.csproj",
+        "projectName": "Data",
+        "projectPath": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Data\\Data.csproj",
         "packagesPath": "C:\\Users\\ZEAL INSTITUTE\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Contollers\\obj\\",
+        "outputPath": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Data\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\ZEAL INSTITUTE\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -93,11 +105,7 @@
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
-            "projectReferences": {
-              "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\CommonLayer\\CommonLayer.csproj": {
-                "projectPath": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\CommonLayer\\CommonLayer.csproj"
-              }
-            }
+            "projectReferences": {}
           }
         },
         "warningProperties": {
@@ -114,12 +122,66 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
-          "dependencies": {
-            "Microsoft.AspNetCore.Mvc.Core": {
-              "target": "Package",
-              "version": "[2.3.0, )"
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
             }
           },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Entity\\Entity.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Entity\\Entity.csproj",
+        "projectName": "Entity",
+        "projectPath": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Entity\\Entity.csproj",
+        "packagesPath": "C:\\Users\\ZEAL INSTITUTE\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Entity\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ZEAL INSTITUTE\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
           "imports": [
             "net461",
             "net462",
@@ -224,8 +286,14 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Contollers\\Contollers.csproj": {
-                "projectPath": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Contollers\\Contollers.csproj"
+              "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\CommonLayer\\CommonLayer.csproj": {
+                "projectPath": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\CommonLayer\\CommonLayer.csproj"
+              },
+              "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Data\\Data.csproj": {
+                "projectPath": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Data\\Data.csproj"
+              },
+              "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Entity\\Entity.csproj": {
+                "projectPath": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Entity\\Entity.csproj"
               },
               "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Repository\\Repository.csproj": {
                 "projectPath": "C:\\Users\\ZEAL INSTITUTE\\Desktop\\switch_project\\traveltogether\\backend\\Repository\\Repository.csproj"

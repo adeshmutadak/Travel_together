@@ -1,7 +1,11 @@
 
+using CommonLayer;
+using CommonLayer.EncryptAndDecrypt;
 using CommonLayer.Logging;
 using Microsoft.EntityFrameworkCore;
+using Repository;
 using Serilog;
+using Services;
 using Travel_Together.Data;
 
 namespace Travel_Together
@@ -30,6 +34,10 @@ namespace Travel_Together
 
             //Addding Services started here
             builder.Services.AddSingleton<ILoggerManager, LoggerManager>();
+            builder.Services.AddScoped<IAuthService, AuthService>();
+            builder.Services.AddScoped<IAuthRepo, AuthRepo>();
+            builder.Services.AddScoped<ITokenService, TokenService>();
+            builder.Services.AddScoped<ICryptoHelper, CryptoHelper>();
 
             //Addding Services End here
             builder.Services.AddControllers();
